@@ -1,0 +1,22 @@
+# Dependencies & build output
+node_modules/
+dist/
+.vercel/
+*.tsbuildinfo
+
+# Deployment archives
+*.zip
+*.apk
+
+# Environment & logs
+.env
+.env.*
+!.env.example
+*.log
+npm-debug.log*
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
